@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} for dogs and cats | Free printable • Pet Med Reminder</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="https://petmedreminder.com{{ page.url }}">
+<link rel="stylesheet" href="/assets/worksheet.css">
+</head>
+<body data-page-version="worksheet-1">
+<main>
+<header><a href="/">Pet Med Reminder</a><span>Free printable</span></header>
+<h1>{{ page.title }}</h1>
+<p class="screen">{{ page.description }}</p>
+<p>Use your vet’s instructions. Call the clinic if anything is unclear.</p>
+<div class="details">
+<label>Pet’s name<textarea rows="1"></textarea></label>
+{% assign fields = page.fields | split: "|" %}
+{% for field in fields %}<label>{{ field }}<textarea rows="1"></textarea></label>{% endfor %}
+</div>
+<section aria-label="Schedule">
+{% assign columns = page.columns | split: "|" %}
+{% for i in (1..5) %}
+<fieldset><legend>Entry {{ i }}</legend>
+{% for col in columns %}<label>{{ col }}<textarea rows="2"></textarea></label>{% endfor %}
+</fieldset>
+{% endfor %}
+</section>
+<button type="button" id="more">Add a row</button>
+<label>{{ page.notes }}<textarea rows="3"></textarea></label>
+<div class="screen">
+<p>Entries stay on this page. Print or save a PDF before you leave.</p>
+<button type="button" id="print">Print or save PDF</button>
+<p>Want reminders on your phone? <a class="store-link" data-link="worksheet" href="https://apps.apple.com/us/app/pet-med-reminder-tracker/id6772127484?pt=364248&amp;ct={{ page.token }}&amp;mt=8">Get Pet Med Reminder for iPhone</a></p>
+<nav><a href="/pet-medication-schedule/">Daily schedule</a> · <a href="/pet-surgery-recovery/">Surgery recovery</a> · <a href="/pet-sitter-medications/">Sitter sheet</a> · <a href="/privacy/">Privacy</a></nav>
+</div>
+<footer>petmedreminder.com{{ page.url }}</footer>
+</main>
+<script>
+const schedule = document.querySelector('section');
+document.querySelector('#more').onclick = () => {
+  const entry = schedule.firstElementChild.cloneNode(true);
+  entry.querySelector('legend').textContent = 'Entry ' + (schedule.children.length + 1);
+  entry.querySelectorAll('textarea').forEach(field => {
+    field.value = '';
+    field.style.height = '';
+  });
+  schedule.append(entry);
+  entry.querySelector('textarea').focus();
+};
+document.addEventListener('input', ({target}) => {
+  if (target.tagName !== 'TEXTAREA') return;
+  target.style.height = 'auto';
+  target.style.height = (target.scrollHeight + 2) + 'px';
+});
+document.querySelector('#print').onclick = () => window.print();
+// Print flowing text so wrapped lines survive a change of paper size.
+window.addEventListener('beforeprint', () => {
+  document.querySelectorAll('textarea').forEach(field => {
+    const copy = document.createElement('span');
+    copy.className = 'paper';
+    copy.textContent = field.value;
+    field.after(copy);
+  });
+});
+window.addEventListener('afterprint', () => document.querySelectorAll('.paper').forEach(el => el.remove()));
+</script>
+{% include analytics.html %}
+</body>
+</html>

@@ -86,6 +86,12 @@ sitemap: false
 <script>
 (function () {
   var STORE_URL = "https://apps.apple.com/us/app/pet-med-reminder-tracker/id6772127484";
+  var clinic = new URLSearchParams(location.search).get("clinic");
+  var knownClinics = ["spay-vax","vnc","penn","tufts","vsc-fl","vsc","ucd","angell","access","remedy","laaser","avets","bp-north","pvc","medvet","rivers","penn-hills","boros","anvh","holiday","plum","pike","greentree","eastend","harts"];
+  if (knownClinics.indexOf(clinic) !== -1) {
+    STORE_URL += "?pt=364248&ct=vet-" + clinic + "&mt=8";
+    document.getElementById("store-link").href = STORE_URL;
+  }
   // Android first: the iPad test below also matches any touch device that
   // reports a Mac platform, so it must not see an Android user agent (the same
   // order as /app/).
