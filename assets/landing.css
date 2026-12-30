@@ -1,0 +1,430 @@
+/* Pet Med Reminder: additions for the three search landing pages.
+   Load after site.css. It adds components and changes no rule in site.css.
+   Same limits as site.css: tokens only, no gradients, no shadows, and at most
+   one terracotta accent per section (the italic word in the heading). */
+
+/* Type: a long headline runs one step smaller than the homepage h1 */
+
+h1.display.long {
+  font-size: clamp(2.75rem, 10.5vw, 4.75rem);
+  line-height: 1.02;
+}
+
+.hero .support { text-wrap: balance; }
+.hero .lede { max-width: 36rem; }
+
+/* Hero plate: a typeset figure rises out of the light sage band,
+   as the phone does on the homepage */
+
+.hero-plate {
+  position: relative;
+  margin-top: 44px;
+  padding-bottom: 48px;
+  text-align: left;
+}
+.hero-plate::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 96px;
+  bottom: 0;
+  background: var(--light-sage);
+}
+.hero-plate .wrap { position: relative; }
+.hero-plate.preview { padding-bottom: 0; }
+@media (min-width: 720px) {
+  .hero-plate { padding-bottom: 72px; }
+}
+
+.after-plate {
+  padding: 20px 0 0;
+  text-align: center;
+}
+.after-plate p { margin: 0; }
+
+/* Sheet: the plain surface every typeset figure sits on */
+
+.sheet {
+  margin: 0;
+  background: var(--cream);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 20px;
+}
+@media (min-width: 720px) {
+  .sheet { padding: 32px; }
+}
+
+.sheet.narrow { max-width: 680px; margin-left: auto; margin-right: auto; }
+
+.sheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin: 0 0 20px;
+}
+.sheet-head .label { margin: 0; }
+
+.sample {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--deep-sage);
+  margin: 0;
+}
+
+.sheet-foot {
+  margin: 20px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-size: 15px;
+  color: var(--deep-sage);
+}
+
+.feature .figure-wide { margin-top: 40px; }
+.feature .copy .sheet { margin-top: 28px; }
+.feature .more { margin: 1.2em 0 0; font-weight: 600; }
+
+/* A feature whose visual is a wide figure, not a phone */
+
+.feature.stack .wrap,
+.feature .wrap.solo { display: block; }
+.feature.stack .copy { max-width: 36rem; }
+
+/* Plan chart: one lane per medicine over the days of the plan */
+
+.plan {
+  --days: 14;
+}
+.plan-days,
+.plan .track {
+  display: grid;
+  grid-template-columns: repeat(var(--days), minmax(0, 1fr));
+  column-gap: 2px;
+}
+.plan-days {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 11px;
+  color: var(--deep-sage);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.plan-days span { text-align: center; }
+.plan-month {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep-sage);
+  margin: 0 0 4px;
+}
+
+.lane { padding: 18px 0 0; }
+.lane-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin: 0 0 8px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.lane-name span {
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--deep-sage);
+}
+.plan .seg {
+  min-width: 0;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.seg.a { background: var(--deep-sage); color: var(--cream); }
+.seg.b { background: var(--sage); color: var(--ink); }
+.seg.c { background: var(--light-sage); color: var(--ink); }
+.seg.open {
+  background: transparent;
+  color: var(--deep-sage);
+  border: 1px solid var(--sage);
+  border-right: 0;
+  border-radius: 6px 0 0 6px;
+}
+.lane-text {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+@media (min-width: 720px) {
+  .plan-days { font-size: 12px; }
+  .lane-text { font-size: 16px; }
+}
+
+/* Stages: the steps of a taper, set large */
+
+.stages {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.stages li {
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+}
+.stages li:first-child { border-top: 0; padding-top: 0; }
+.stages .step {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep-sage);
+  margin: 0 0 6px;
+}
+.stages .amount {
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0 0 8px;
+}
+.stages .when { margin: 0 0 2px; }
+.stages .span {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--deep-sage);
+  margin: 0;
+}
+@media (min-width: 720px) {
+  .stages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stages li {
+    padding: 0 28px;
+    border-top: 0;
+    border-left: 1px solid var(--rule);
+  }
+  .stages li:first-child { padding-left: 0; border-left: 0; }
+  .stages .amount { font-size: 3rem; }
+}
+
+/* Ruled table: reminders by date, the discharge sheet, plan against record */
+
+.ruled {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.ruled th,
+.ruled td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 16px 14px 0;
+  border-top: 1px solid var(--rule);
+  font-weight: 400;
+}
+.ruled thead th {
+  border-top: 0;
+  padding-top: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep-sage);
+}
+.ruled tbody th {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 14px;
+  white-space: nowrap;
+  padding-top: 16px;
+}
+.ruled td:last-child, .ruled th:last-child { padding-right: 0; }
+.ruled ul { margin: 0; padding: 0; list-style: none; }
+.ruled .quiet { color: var(--deep-sage); }
+.ruled .said {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+.ruled .field { color: var(--deep-sage); font-weight: 600; }
+@media (min-width: 720px) {
+  .ruled.enter td:last-child { width: 38%; }
+  .ruled.enter td:nth-child(2) { padding-right: 32px; }
+}
+
+/* On a phone a three-column table reads as one block per row */
+@media (max-width: 719px) {
+  .ruled.blocks, .ruled.blocks tbody, .ruled.blocks tr,
+  .ruled.blocks th, .ruled.blocks td { display: block; }
+  .ruled.blocks thead { display: none; }
+  .ruled.blocks tr { padding: 14px 0; border-top: 1px solid var(--rule); }
+  .ruled.blocks tr:first-child { border-top: 0; padding-top: 0; }
+  .ruled.blocks th, .ruled.blocks td { border: 0; padding: 0; }
+  .ruled.blocks tbody th { padding: 0 0 8px; }
+  .ruled.blocks td + td { margin-top: 10px; }
+  .ruled.blocks td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--deep-sage);
+    margin-bottom: 2px;
+  }
+}
+
+/* Round: the doses due at one time, as the app lists them */
+
+.round + .round { margin-top: 28px; }
+.round-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ink);
+}
+.round-head .time { font-size: 15px; }
+.round-head .one {
+  font-size: 15px;
+  color: var(--deep-sage);
+}
+.doses { margin: 0; padding: 0; list-style: none; }
+.doses li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 2px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.doses .name { font-weight: 600; line-height: 1.35; }
+.doses .meta {
+  grid-column: 1;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--deep-sage);
+}
+.doses .state {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+
+/* Dose state: given, due, skipped, missed. Shape and word, never color alone */
+
+.state {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.state::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--deep-sage);
+  flex: none;
+}
+.state.given::before { background: var(--deep-sage); }
+.state.due { color: var(--deep-sage); }
+.state.due::before { border-color: var(--warm-gray); border-style: dashed; }
+.state.skipped::before { border: 0; border-radius: 1px; height: 2px; background: var(--deep-sage); }
+.state.missed::before { border-color: var(--ink); }
+
+/* Report: a facsimile of the exported PDF. White paper, system-plain type */
+
+.sheet.report {
+  background: #fff;
+  border-radius: 3px;
+  padding: 22px 14px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: #000;
+  font-variant-numeric: tabular-nums;
+}
+.report .r-title { font-size: 1.6em; font-weight: 600; margin: 0 0 0.5em; }
+.report .r-range { color: var(--deep-sage); margin: 0 0 0.9em; }
+.report .r-sum { font-size: 1.12em; font-weight: 500; margin: 0 0 1em; }
+.report table { width: 100%; border-collapse: collapse; }
+.report th, .report td {
+  text-align: left;
+  padding: 0.42em 0.8em 0.42em 0;
+  border-bottom: 1px solid rgba(60, 60, 67, 0.2);
+  white-space: nowrap;
+  font-weight: 400;
+}
+.report thead th { font-weight: 600; }
+.report th:last-child, .report td:last-child { padding-right: 0; }
+@media (min-width: 480px) {
+  .sheet.report { padding: 28px 24px; font-size: 12px; }
+}
+@media (min-width: 720px) {
+  .sheet.report { padding: 48px; font-size: 14px; max-width: 760px; margin: 0 auto; }
+  .report th, .report td { padding-right: 1.4em; }
+}
+.sheet.report.excerpt { max-width: none; padding: 18px 16px; font-size: 11.5px; }
+@media (min-width: 720px) {
+  .sheet.report.excerpt { padding: 24px; font-size: 13px; }
+}
+
+/* Keep all six columns readable on a narrow screen. */
+.report th:last-child, .report td:last-child { white-space: normal; }
+.feature .copy { min-width: 0; }
+@media (max-width: 479px) {
+  .sheet.report, .sheet.report.excerpt { padding: 18px 10px; }
+  .report th, .report td { padding-right: 0.4em; }
+  .report th:last-child, .report td:last-child { width: 5em; }
+  .doses .meta { grid-column: 1 / -1; }
+  .doses .state { grid-row: 1; }
+}
+@media (max-width: 359px) {
+  .report td:nth-child(3) { white-space: normal; }
+  .sheet.report.excerpt { font-size: 10.5px; }
+  .sheet { padding: 15px; }
+}
+
+/* Related pages */
+
+.related {
+  padding: 72px 0 0;
+  border-top: 1px solid var(--rule);
+}
+.related ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 52rem;
+  border-top: 1px solid var(--rule);
+}
+.related li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.related a { font-weight: 600; }
+.related span { display: block; }
+@media (min-width: 720px) {
+  .related li {
+    display: grid;
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 24px;
+    padding: 16px 0;
+  }
+}

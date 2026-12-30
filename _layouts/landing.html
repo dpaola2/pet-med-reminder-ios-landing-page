@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} | Pet Med Reminder</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="https://petmedreminder.com{{ page.url }}">
+<meta name="apple-itunes-app" content="app-id=6772127484">
+<meta name="theme-color" content="#FBF9F6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pet Med Reminder">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.summary | escape }}">
+<meta property="og:url" content="https://petmedreminder.com{{ page.url }}">
+<meta property="og:image" content="https://petmedreminder.com/assets/img/og-{{ page.token }}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.headline | strip_html | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/landing.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Pet Med Reminder",
+      "operatingSystem": "iOS 17 or later, iPadOS 17 or later",
+      "applicationCategory": "HealthApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "url": "https://petmedreminder.com{{ page.url }}",
+      "downloadUrl": "https://apps.apple.com/us/app/pet-med-reminder-tracker/id6772127484",
+      "featureList": {{ page.features | jsonify }}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for item in page.questions %}
+        { "@type": "Question", "name": {{ item.question | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} } }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page-version="landing-1">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/img/icon.svg" width="30" height="30" alt=""><span>Pet Med Reminder</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/fosters/">For foster homes</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <h1 class="display long" id="hero-title">{{ page.headline }}</h1>
+      <p class="support">{{ page.support | escape }}</p>
+      <p class="lede">{{ page.lede | escape }}</p>
+      {% include landing-download.html position="hero" %}
+    </div>
+    {% include {{ page.token | prepend: "figure-" | append: ".html" }} %}
+  </section>
+
+  {{ content }}
+  <section class="questions" aria-labelledby="questions-title">
+    <div class="wrap">
+      <h2 class="label" id="questions-title">Questions</h2>
+      <div class="qa">
+        {% for item in page.questions %}
+        <div>
+          <h3>{{ item.question | escape }}</h3>
+          <p>{{ item.answer | escape }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <h2 class="label" id="related-title">More</h2>
+      <ul>
+        {% assign guides = site.pages | where: "layout", "landing" | sort: "token" %}
+        {% for guide in guides %}
+        {% unless guide.url == page.url %}
+        <li><a href="{{ guide.url }}">{{ guide.label | escape }}</a><span>{{ guide.blurb | escape }}</span></li>
+        {% endunless %}
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  <section class="closing" aria-label="Download">
+    <div class="wrap">
+      {% include landing-download.html position="closing" %}
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p>Made in Pittsburgh by Dave Paola.</p>
+      <p>Contact: <a href="mailto:dpaola2@gmail.com">dpaola2@gmail.com</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/pet-medication-schedule/">Medication schedule</a>
+      <a href="/pet-surgery-recovery/">Surgery chart</a>
+      <a href="/pet-sitter-medications/">Sitter sheet</a>
+      <a href="/fosters/">For foster homes</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+{% include analytics.html %}
+</body>
+</html>

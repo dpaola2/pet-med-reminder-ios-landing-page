@@ -1,0 +1,145 @@
+---
+layout: landing
+permalink: /post-surgery-medication-tracker/
+token: post-surgery-medication-tracker
+title: "Post-surgery medication tracker for dogs and cats"
+description: "Home from surgery with several medications? Pet Med Reminder shows which ones need food, reminds you at each time and stops when a course ends. Free on iPhone and iPad."
+summary: "Which medicine needs food, what is due now, and when each course ends. Free on iPhone and iPad, no account."
+label: "Post-surgery medication tracker"
+blurb: "Biscuit’s first days at home, from the discharge sheet to the recheck."
+headline: "Home from surgery.<br> <em>Now</em> what?"
+support: "Put the discharge sheet on your phone."
+lede: "Pet Med Reminder is a free app for iPhone and iPad, for dogs and cats. Copy each medicine from the discharge instructions. The app shows which ones need food, reminds you at each time and stops the reminders when a course ends."
+features:
+  - "Food instruction on each dose: with food, before food or after food"
+  - "Courses with a set number of days whose reminders stop after the last dose"
+  - "Several medicines due at the same time grouped into one reminder"
+  - "Given, skipped and missed doses recorded with the time"
+  - "Free PDF export of the medication history for the recheck"
+  - "For dogs and cats"
+questions:
+  - question: "Does it show which medications need food?"
+    answer: "Yes. For each medicine you choose with food, before food or after food. The instruction shows beside each dose."
+  - question: "Do the reminders stop when a course ends?"
+    answer: "Yes. Give the course a number of days. The app shows the date of the last dose, and the reminders stop after it."
+  - question: "What if I miss a dose?"
+    answer: "The app records it as missed, and Today shows it so that you can log it late. The app does not tell you what to do about a missed dose. Call your clinic."
+  - question: "Does it work for cats?"
+    answer: "Yes. It works for dogs and cats, and for more than one pet at a time."
+  - question: "Can someone else give the doses?"
+    answer: "You can print a care sheet for a sitter. It lists each medicine with its amount, times and instructions. The app does not share a live log between two people's accounts."
+  - question: "What does it cost?"
+    answer: "It is free. There are no ads, there is no subscription and you do not need an account."
+---
+
+  <section class="feature stack" aria-labelledby="copy-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="copy-title">Copy the sheet, <em>line</em> by line.</h2>
+        <p>Biscuit came home on Sunday evening with three bottles and a page of instructions. Each line on the page becomes one medicine in the app. You enter the amount, the times, the food instruction and the number of days.</p>
+        <p>The app does not check a dose. If a line on the sheet is not clear, call the clinic before you enter it.</p>
+      </div>
+      <figure class="sheet figure-wide" aria-labelledby="sheet-title">
+        <div class="sheet-head">
+          <h3 class="label" id="sheet-title">From Biscuit&rsquo;s discharge sheet to the app</h3>
+          <p class="sample">Fictional example</p>
+        </div>
+        <table class="ruled blocks enter">
+          <thead>
+            <tr><th scope="col">Medicine</th><th scope="col">The sheet says</th><th scope="col">You enter</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Pain tablet</th>
+              <td data-label="The sheet says"><span class="said">1 tablet twice a day for 5 days, then once a day for 5 days, then &frac12; tablet once a day for 4 days. Give with food.</span></td>
+              <td data-label="You enter"><ul><li><span class="field">How long</span> Changes over time, 3 steps</li><li><span class="field">Food</span> With food</li></ul></td>
+            </tr>
+            <tr>
+              <th scope="row">Antibiotic</th>
+              <td data-label="The sheet says"><span class="said">1 capsule every 12 hours for 10 days, after a meal. Finish the whole course.</span></td>
+              <td data-label="You enter"><ul><li><span class="field">How long</span> For a set number of days: 10</li><li><span class="field">Food</span> After food</li><li><span class="field">Instructions</span> Finish the whole course</li></ul></td>
+            </tr>
+            <tr>
+              <th scope="row">Joint chew</th>
+              <td data-label="The sheet says"><span class="said">Continue 1 chew each morning.</span></td>
+              <td data-label="You enter"><ul><li><span class="field">How long</span> Ongoing</li></ul></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="morning-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="morning-title">One reminder for the <em>morning</em>.</h2>
+        <p>Three medicines are due at <span class="time">8:00 AM</span>. The app sends one notification for the three, and it lists each one. The food instruction is beside each dose in the app, so you know which one waits until Biscuit has eaten.</p>
+      </div>
+      {% include landing-screen.html name="round-notification" alt="One 8 AM notification lists Biscuit’s antibiotic after food, joint chew and pain tablet with food." %}
+    </div>
+  </section>
+
+  <section class="feature flip" aria-labelledby="given-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="given-title">Tap when it is <em>given</em>.</h2>
+        <p>Mark the whole round given with one tap, from the notification or in the app. If Biscuit refused a tablet, mark that one skipped. A dose that you did not log stays on Today, and you can log it late.</p>
+        <dl class="facts">
+          <div><dt>Mon, Mar 1</dt><dd>5 of 5 doses given.</dd></div>
+          <div><dt>Tue, Mar 2</dt><dd>5 of 5 doses given.</dd></div>
+          <div><dt>Wed, Mar 3</dt><dd>5 of 5 doses given. The evening round was late, at <span class="time">9:42 PM</span>.</dd></div>
+          <div><dt>Thu, Mar 4</dt><dd>4 of 5 doses given. Biscuit skipped the morning pain tablet.</dd></div>
+        </dl>
+      </div>
+      {% include landing-screen.html name="today-plan" alt="Biscuit’s Today screen with three medicines at 8 AM, two at 8 PM and one Mark all given button per round." %}
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="ends-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="ends-title">Day 10. The antibiotic <em>ends</em>.</h2>
+        <p>The last capsule is on the evening of Mar 10. After that, Today shows that the course is finished and how many doses Biscuit got: 19 of 20. The antibiotic reminders stop. The record stays in History.</p>
+        <dl class="facts">
+          <div><dt>Antibiotic</dt><dd>Last dose Mar 10. Reminders stop.</dd></div>
+          <div><dt>Pain tablet</dt><dd>Last dose Mar 14. Reminders stop.</dd></div>
+          <div><dt>Joint chew</dt><dd>No end date. The morning reminder continues.</dd></div>
+        </dl>
+      </div>
+      {% include landing-screen.html name="course-finished" alt="Biscuit’s antibiotic course is finished. Today shows 19 of 20 doses given and a link to the history." %}
+    </div>
+  </section>
+
+  <section class="feature text-only" aria-labelledby="recheck-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="recheck-title">Bring the record to the <em>recheck</em>.</h2>
+        <p>Before the follow-up visit, open History and export Mar 1 to Mar 14 as a PDF. It lists each dose with the time it was due and the time it was given. The export is free.</p>
+        <p class="more"><a href="/pet-medication-log-pdf/">See the sample report &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts-section" aria-labelledby="facts-title">
+    <div class="wrap">
+      <h2 class="label" id="facts-title">Facts</h2>
+      <dl class="facts">
+        <div><dt>Price</dt><dd>Free. No ads, no subscription.</dd></div>
+        <div><dt>Works on</dt><dd>iPhone and iPad with iOS 17 or later.</dd></div>
+        <div><dt>Account</dt><dd>None</dd></div>
+        <div><dt>Pets</dt><dd>Dogs and cats. No limit on pets or medicines.</dd></div>
+        <div><dt>Food</dt><dd>With food, before food or after food, shown beside each dose.</dd></div>
+        <div><dt>Courses</dt><dd>Set the length of the course. Its reminders stop after the last dose.</dd></div>
+        <div><dt>Doses</dt><dd>The app does not calculate a dose and does not recommend one. Enter what your surgery team prescribed.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="chart-title">
+    <div class="wrap">
+      <h2 class="display" id="chart-title">Want a chart on the <em>fridge</em> too?</h2>
+      <p>The free surgery recovery chart is a page that you print and fill in by hand. Use it for the things that the app does not hold: activity limits, what you saw each day and your questions for the recheck.</p>
+      <p class="more"><a href="/pet-surgery-recovery/">Free printable surgery recovery chart &rarr;</a></p>
+    </div>
+  </section>

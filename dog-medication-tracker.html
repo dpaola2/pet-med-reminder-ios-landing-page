@@ -1,0 +1,186 @@
+---
+layout: landing
+permalink: /dog-medication-tracker/
+token: dog-medication-tracker
+title: "Dog medication tracker for tapers and changing doses"
+description: "A free iPhone and iPad app for a dog on several medications. Enter a taper as one medicine with steps, and the reminders change when the dose changes. No account."
+summary: "Enter a taper as one medicine with steps. The reminders change when the dose changes. Free on iPhone and iPad, no account."
+label: "Dog medication tracker"
+blurb: "How Biscuit’s plan goes into the app, with a dose that steps down."
+headline: "When the dose <em>changes</em>, the reminders change too."
+support: "A free medication tracker for a dog on a changing schedule."
+lede: "Enter your vet’s taper once in Pet Med Reminder. Reminders change automatically on the right day. Track several medicines and share a PDF with your vet, free on iPhone and iPad."
+features:
+  - "Tapering schedules entered as one medicine with steps"
+  - "Reminders that change when the prescribed schedule changes"
+  - "Several medicines due at the same time grouped into one reminder"
+  - "Courses with a set number of days that end automatically"
+  - "Given, skipped and missed doses recorded with the time"
+  - "Free PDF export of the medication history for any date range"
+questions:
+  - question: "Can I enter a dose that changes over time?"
+    answer: "Yes. Under How long, choose Changes over time. Add one step for each amount, with its times and its number of days. The app starts each step on the correct day."
+  - question: "Does it work for a prednisone taper?"
+    answer: "Yes. A steroid taper is one medicine with steps. Enter the steps that your vet prescribed. The app does not suggest a taper, and it does not check one."
+  - question: "What if the vet changes the plan?"
+    answer: "Edit the step. A change to a step changes that step only. You can also stop a medicine early, and the history records the date."
+  - question: "How many medications can I track?"
+    answer: "There is no limit on pets or medicines. Doses that are due at the same time arrive as one reminder."
+  - question: "What does it cost?"
+    answer: "It is free. There are no ads and there is no subscription. The PDF export is free too."
+  - question: "Do I need an account?"
+    answer: "No. You can use the app without signing up. Your own devices can sync through iCloud."
+---
+
+  <section class="feature" aria-labelledby="taper-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="taper-title">A taper is <em>one</em> entry.</h2>
+        <p>Biscuit&rsquo;s vet prescribed a pain tablet that steps down over 14 days. In the app, that is one medicine with three steps. Each step has its own amount, its own times and its own number of days.</p>
+        <p>You enter the steps once, and the app works out the dates. A steroid taper goes in the same way.</p>
+        <ol class="steps">
+          <li>Add a care item. Type the medicine name as it is on the label.</li>
+          <li>Under How long, choose <strong>Changes over time</strong>.</li>
+          <li>Add a step for each amount: how much, at what times, for how many days.</li>
+          <li>Save. The app shows the date of the last dose and the number of days in all.</li>
+        </ol>
+      </div>
+      {% include landing-screen.html name="taper-steps" alt="Biscuit’s pain tablet on day 7 of 14. Step 1 is done, step 2 is current and step 3 starts March 11." %}
+    </div>
+    <div class="wrap solo">
+      <figure class="sheet figure-wide" aria-labelledby="stages-title">
+        <div class="sheet-head">
+          <h3 class="label" id="stages-title">Pain tablet, as the app holds it</h3>
+          <p class="sample">Fictional example</p>
+        </div>
+        <ol class="stages">
+          <li>
+            <p class="step">Step 1</p>
+            <p class="amount">1 tablet</p>
+            <p class="when">Daily at <span class="time">8:00 AM</span>, <span class="time">8:00 PM</span></p>
+            <p class="span">5 days &middot; Mar 1 to Mar 5</p>
+          </li>
+          <li>
+            <p class="step">Step 2</p>
+            <p class="amount">1 tablet</p>
+            <p class="when">Daily at <span class="time">8:00 AM</span></p>
+            <p class="span">5 days &middot; Mar 6 to Mar 10</p>
+          </li>
+          <li>
+            <p class="step">Step 3</p>
+            <p class="amount">&frac12; tablet</p>
+            <p class="when">Daily at <span class="time">8:00 AM</span></p>
+            <p class="span">4 days &middot; Mar 11 to Mar 14</p>
+          </li>
+        </ol>
+        <p class="sheet-foot">Last dose Mar 14 &middot; 14 days in all. With food.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature stack" aria-labelledby="follow-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="follow-title">The reminders <em>follow</em> the plan.</h2>
+        <p>On Mar 6 the evening pain tablet stops, so the <span class="time">8:00 PM</span> reminder names one medicine where it named two. On Mar 11 the antibiotic is finished, and the evening reminder stops. You do not edit a reminder on any of those days.</p>
+      </div>
+      <figure class="sheet figure-wide" aria-labelledby="reminders-title">
+        <div class="sheet-head">
+          <h3 class="label" id="reminders-title">What each of Biscuit&rsquo;s reminders covers</h3>
+          <p class="sample">Fictional example</p>
+        </div>
+        <table class="ruled blocks">
+          <thead>
+            <tr><th scope="col">Dates</th><th scope="col">8:00 AM reminder</th><th scope="col">8:00 PM reminder</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Mar 1 to Mar 5</th>
+              <td data-label="8:00 AM reminder"><ul><li>Pain tablet, 1 tablet</li><li>Antibiotic, 1 capsule</li><li>Joint chew, 1 chew</li></ul></td>
+              <td data-label="8:00 PM reminder"><ul><li>Pain tablet, 1 tablet</li><li>Antibiotic, 1 capsule</li></ul></td>
+            </tr>
+            <tr>
+              <th scope="row">Mar 6 to Mar 10</th>
+              <td data-label="8:00 AM reminder"><ul><li>Pain tablet, 1 tablet</li><li>Antibiotic, 1 capsule</li><li>Joint chew, 1 chew</li></ul></td>
+              <td data-label="8:00 PM reminder"><ul><li>Antibiotic, 1 capsule</li></ul></td>
+            </tr>
+            <tr>
+              <th scope="row">Mar 11 to Mar 14</th>
+              <td data-label="8:00 AM reminder"><ul><li>Pain tablet, &frac12; tablet</li><li>Joint chew, 1 chew</li></ul></td>
+              <td data-label="8:00 PM reminder"><span class="quiet">No reminder</span></td>
+            </tr>
+            <tr>
+              <th scope="row">From Mar 15</th>
+              <td data-label="8:00 AM reminder"><ul><li>Joint chew, 1 chew</li></ul></td>
+              <td data-label="8:00 PM reminder"><span class="quiet">No reminder</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="round-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="round-title">Three medicines, <em>one</em> morning round.</h2>
+        <p>At <span class="time">8:00 AM</span> Biscuit gets a pain tablet, an antibiotic and a joint chew. The app sends one notification for all three, and it lists each one. Mark all given with one tap. If Biscuit refused one, open the app and mark that dose skipped.</p>
+        <figure class="sheet" aria-label="Biscuit's 8:00 AM round on Mar 3">
+          <div class="round">
+            <div class="round-head"><span class="time">8:00 AM</span><span class="one">One reminder</span></div>
+            <ul class="doses">
+              <li><span class="name">Pain tablet</span><span class="meta">1 tablet &middot; with food<br>Step 1 of 3 &middot; Day 3 of 14</span><span class="state given">Given</span></li>
+              <li><span class="name">Antibiotic</span><span class="meta">1 capsule &middot; after food<br>Day 3 of 10</span><span class="state given">Given</span></li>
+              <li><span class="name">Joint chew</span><span class="meta">1 chew</span><span class="state given">Given</span></li>
+            </ul>
+          </div>
+        </figure>
+      </div>
+      {% include landing-screen.html name="today-plan" alt="Biscuit’s Today screen with three medicines at 8 AM, two at 8 PM and one Mark all given button per round." %}
+    </div>
+  </section>
+
+  <section class="feature flip" aria-labelledby="vet-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="vet-title">Show the vet <em>every</em> dose.</h2>
+        <p>The app records each dose as given, skipped or missed, with the time. Before the recheck, open History, pick the dates and export a PDF. The export is free.</p>
+        <figure class="sheet report excerpt" aria-label="Four rows from the sample PDF">
+          <table>
+            <thead><tr><th>Date</th><th>Item</th><th>Sched</th><th>Status</th><th>Actual</th></tr></thead>
+            <tbody>
+              <tr><td>Mar 3</td><td>Antibiotic</td><td>8:00 PM</td><td>Given</td><td>Mar 3, 9:42 PM</td></tr>
+              <tr><td>Mar 3</td><td>Pain tablet</td><td>8:00 PM</td><td>Given</td><td>Mar 3, 9:42 PM</td></tr>
+              <tr><td>Mar 4</td><td>Antibiotic</td><td>8:00 AM</td><td>Given</td><td>Mar 4, 8:02 AM</td></tr>
+              <tr><td>Mar 4</td><td>Pain tablet</td><td>8:00 AM</td><td>Skipped</td><td>Mar 4, 8:03 AM</td></tr>
+            </tbody>
+          </table>
+        </figure>
+        <p class="more"><a href="/pet-medication-log-pdf/">See the sample report &rarr;</a></p>
+      </div>
+      {% include landing-screen.html name="history" alt="Biscuit’s History shows the March 4 pain tablet marked skipped at 8:03 AM and the share button at the top right." %}
+    </div>
+  </section>
+
+  <section class="facts-section" aria-labelledby="facts-title">
+    <div class="wrap">
+      <h2 class="label" id="facts-title">Facts</h2>
+      <dl class="facts">
+        <div><dt>Price</dt><dd>Free. No ads, no subscription.</dd></div>
+        <div><dt>Works on</dt><dd>iPhone and iPad with iOS 17 or later.</dd></div>
+        <div><dt>Account</dt><dd>None</dd></div>
+        <div><dt>Changing doses</dt><dd>One medicine can have several steps. Each step has an amount, its times and a number of days.</dd></div>
+        <div><dt>Several medicines</dt><dd>No limit on pets or medicines. Doses due at the same time arrive as one reminder.</dd></div>
+        <div><dt>Courses</dt><dd>Set the length of the course. Its reminders stop after the last dose.</dd></div>
+        <div><dt>Doses</dt><dd>The app does not calculate a dose and does not recommend one. Enter what your vet prescribed.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="paper-title">
+    <div class="wrap">
+      <h2 class="display" id="paper-title">Want it on <em>paper</em>?</h2>
+      <p>The free printable medication schedule has a row for each dose: the medicine, the amount, the time it is due and the time you gave it. Print one copy for each day.</p>
+      <p class="more"><a href="/pet-medication-schedule/">Free printable medication schedule &rarr;</a></p>
+    </div>
+  </section>

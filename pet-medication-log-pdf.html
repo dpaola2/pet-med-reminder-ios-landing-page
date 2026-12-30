@@ -1,0 +1,121 @@
+---
+layout: landing
+permalink: /pet-medication-log-pdf/
+token: pet-medication-log-pdf
+title: "Free pet medication log with a PDF report for your vet"
+description: "Pet Med Reminder records each dose as given, skipped or missed, with the time. Export any date range as a PDF for your vet. Free on iPhone and iPad, no account."
+summary: "Each dose recorded as given, skipped or missed, with the time. Export any date range as a PDF. Free on iPhone and iPad, no account."
+label: "Medication log and PDF report"
+blurb: "What the free PDF for your vet contains, with a sample."
+headline: "Show your vet what <em>actually</em> happened."
+support: "A free medication log, with a PDF for the vet."
+lede: "Pet Med Reminder is a free app for iPhone and iPad. It records each dose as given, skipped or missed, with the time. Export any date range as a PDF. No subscription or account required."
+features:
+  - "Medication history with the scheduled time and the actual time of each dose"
+  - "Given, skipped and missed doses"
+  - "Free PDF export for any date range"
+  - "No account"
+questions:
+  - question: "Is the PDF export free?"
+    answer: "Yes. The app is free and the export is part of it. There is no paid plan, no subscription and no limit on the number of exports."
+  - question: "What does the PDF show?"
+    answer: "The report shows the date range and how many doses you gave. Each row lists the date, pet, medicine, scheduled time, status and actual time. For a skipped dose, the actual time is when you logged it. The report does not include dose amounts."
+  - question: "Can I choose the dates?"
+    answer: "Yes. Choose 7, 30 or 90 days, or set the first and last date yourself."
+  - question: "Does it show skipped and missed doses?"
+    answer: "Yes. A dose that you marked skipped shows as Skipped. A past dose with no entry shows as Missed."
+  - question: "Can I correct a dose before I export?"
+    answer: "Yes. Open the dose in History and change its status or the time it was given."
+  - question: "Can my vet see a live copy of the log?"
+    answer: "No. The app does not share a live log between two people's accounts. Send the PDF by email or message, or print it."
+---
+
+  <section class="feature stack" aria-labelledby="plan-record-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="plan-record-title">The schedule is the <em>plan</em>. The log is what happened.</h2>
+        <p>Biscuit&rsquo;s antibiotic was due at <span class="time">8:00 PM</span> on Wednesday. The log shows it was given at <span class="time">9:42 PM</span>. On Thursday morning, the owner marked the pain tablet skipped. Both entries appear in the PDF.</p>
+      </div>
+      <figure class="sheet figure-wide" aria-labelledby="compare-title">
+        <div class="sheet-head">
+          <h3 class="label" id="compare-title">Biscuit&rsquo;s schedule and dose log</h3>
+          <p class="sample">Fictional example</p>
+        </div>
+        <table class="ruled blocks">
+          <thead>
+            <tr><th scope="col">Scheduled</th><th scope="col">The schedule says</th><th scope="col">The log says</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Wed, Mar 3 &middot; 8:00 AM</th>
+              <td data-label="The schedule says">Pain tablet, antibiotic, joint chew</td>
+              <td data-label="The log says"><span class="state given">Given 8:06 AM</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Wed, Mar 3 &middot; 8:00 PM</th>
+              <td data-label="The schedule says">Pain tablet, antibiotic</td>
+              <td data-label="The log says"><span class="state given">Given 9:42 PM</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Thu, Mar 4 &middot; 8:00 AM</th>
+              <td data-label="The schedule says">Pain tablet</td>
+              <td data-label="The log says"><span class="state skipped">Skipped 8:03 AM</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Sun, Mar 7 &middot; 8:00 PM</th>
+              <td data-label="The schedule says">Antibiotic</td>
+              <td data-label="The log says"><span class="state missed">Missed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="export-title">
+    <div class="wrap">
+      <div class="copy">
+        <h2 class="display" id="export-title">Pick the dates. <em>Export</em>.</h2>
+        <ol class="steps">
+          <li>Open History.</li>
+          <li>Choose 7, 30 or 90 days. Or set the first and last date yourself.</li>
+          <li>Tap the share button at the top right. The app makes the PDF.</li>
+          <li>Print it, or send it by email or message.</li>
+        </ol>
+      </div>
+      {% include landing-screen.html name="history" alt="Biscuit’s History shows the March 4 pain tablet marked skipped at 8:03 AM and the share button at the top right." %}
+    </div>
+  </section>
+
+  <section class="facts-section" aria-labelledby="inside-title">
+    <div class="wrap">
+      <h2 class="label" id="inside-title">What the PDF contains</h2>
+      <dl class="facts">
+        <div><dt>Date range</dt><dd>The first and last date that you chose.</dd></div>
+        <div><dt>Summary</dt><dd>The number of doses given out of the number scheduled. Biscuit&rsquo;s reads &ldquo;51 of 53 doses given&rdquo;.</dd></div>
+        <div><dt>One row per dose</dt><dd>The date, the pet, the medicine, the scheduled time, the status and the actual time.</dd></div>
+        <div><dt>Status</dt><dd>Given, Skipped or Missed. A past dose with no entry shows as Missed.</dd></div>
+        <div><dt>Stopped early</dt><dd>If you stopped a medicine before its last day, one line gives the date, and the reason if you chose one.</dd></div>
+        <div><dt>Price</dt><dd>Free. No ads, no subscription. Export as often as you want.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="plain-section" aria-labelledby="uses-title">
+    <div class="wrap">
+      <h2 class="display" id="uses-title">Three visits where it <em>helps</em>.</h2>
+      <dl class="facts">
+        <div><dt>The recheck</dt><dd>The vet asks how the course went. Give them the dates and times, and they can see the late dose and the skipped one.</dd></div>
+        <div><dt>A follow-up</dt><dd>Export the days since the last visit. The vet can compare a change in your pet with the doses of that week.</dd></div>
+        <div><dt>A specialist</dt><dd>A new clinic has no record of the doses given at home. Send the PDF before the appointment.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="paper-title">
+    <div class="wrap">
+      <h2 class="display" id="paper-title">Keeping the log on <em>paper</em>?</h2>
+      <p>The free printable medication schedule has a column for the time a dose is due and a column for the time you gave it. Bring the filled pages to the vet.</p>
+      <p class="more"><a href="/pet-medication-schedule/">Free printable medication schedule &rarr;</a></p>
+    </div>
+  </section>
